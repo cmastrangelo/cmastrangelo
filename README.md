@@ -12,7 +12,7 @@ My name is Carlos Mastrangelo. I'm based in Los Angeles, California.
 
 ## Technical Profiles
 
-[![CodinGame](https://img.shields.io/badge/CodinGame-Legend-F2BB13?style=for-the-badge)](https://www.codingame.com/profile/77bd7fe11e3e88fe1c097a6441462a339237751)
+[![CodinGame](https://img.shields.io/badge/CodinGame-F2BB13?style=for-the-badge)](https://www.codingame.com/profile/77bd7fe11e3e88fe1c097a6441462a339237751)
 
 ## Tools
 
