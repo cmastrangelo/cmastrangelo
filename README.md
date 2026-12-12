@@ -6,7 +6,7 @@ My name is Carlos Mastrangelo. I'm based in Los Angeles, California.
 
 ## Socials
 
-<a href="https://x.com/YOUR_USERNAME">
+<a href="https://x.com/0xaiwa">
   <img height="32" src="https://cdn.simpleicons.org/x/000000/ffffff" alt="X"/>
 </a>
 
