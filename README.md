@@ -6,7 +6,12 @@ My name is Carlos Mastrangelo. I'm based in Los Angeles, California.
 
 ## Socials
 
-[![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=x&logoColor=white)](https://x.com/0xAiwa)
+<a href="https://x.com/YOUR_USERNAME">
+  <img height="32" src="https://cdn.simpleicons.org/x/000000/ffffff" alt="X"/>
+</a>
+
+## Technical Profiles
+
 [![CodinGame](https://img.shields.io/badge/CodinGame-F2BB13?style=for-the-badge&logo=codingame&logoColor=black)](https://www.codingame.com/profile/77bd7fe11e3e88fe1c097a6441462a339237751)
 
 ## Tools
