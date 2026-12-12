@@ -1,5 +1,3 @@
-# Hi there 👋
-
 ## About
 
 My name is Carlos Mastrangelo. I'm based in Los Angeles, California.
